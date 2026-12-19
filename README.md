@@ -1,1 +1,10 @@
-# SJ_MAMSO_PORTFOLIO-
+Sanele John Mamso | Portfolio
+
+My personal portfolio website, built with plain HTML and CSS.
+
+Live site: 
+
+Sections
+Resume, Projects, Achievements, Education and Contact.
+
+Run it through my Netlifly
